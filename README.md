@@ -48,7 +48,7 @@
  ### 四、实现效果演示
 
 小程序手机实现效果演示: <a href ="https://b23.tv/9d188ZC" >B站传送门</a>  <br>
-后台管理实现效果演示: <a href ="https://b23.tv/9d188ZC" >整理中 ~</a>  <br>
+后台管理实现效果演示: <a href ="https://b23.tv/bAOMHv1" >B站传送门</a>  <br>
 
 小程序页面效果展示
 <img width="1080" height="587" alt="image" src="https://github.com/user-attachments/assets/27474c1d-2e88-44fc-911a-b76bec381aec" />
@@ -77,8 +77,16 @@
 
 
 后台管理页面效果演示
+<img width="2560" height="1271" alt="image" src="https://github.com/user-attachments/assets/c59ed488-34fc-4745-bc80-03d00703aa90" />
+<img width="2560" height="1271" alt="image" src="https://github.com/user-attachments/assets/d72c26d2-3754-432c-a913-d5df2ea6ef4a" />
+<img width="2560" height="1271" alt="image" src="https://github.com/user-attachments/assets/01607173-c148-478d-baa0-5c9b47b3fd36" />
+<img width="2560" height="1271" alt="image" src="https://github.com/user-attachments/assets/a633cf8d-de87-4872-814c-0d6fba211c98" />
+<img width="2560" height="1271" alt="image" src="https://github.com/user-attachments/assets/7dd339d1-cedb-42aa-b641-54993672e7ea" />
+<img width="2560" height="1271" alt="image" src="https://github.com/user-attachments/assets/30964a2d-5b34-4b51-aedc-4a49571aa42c" />
+<img width="2560" height="1271" alt="image" src="https://github.com/user-attachments/assets/1ef093e5-48fa-46ad-9afd-071f0211a46b" />
+<img width="2560" height="1271" alt="image" src="https://github.com/user-attachments/assets/6bb2fa9e-1148-4317-ae4f-602f331d59ff" />
 
-待整理~
+
 
 
 ## 系统源码 + 使用说明
@@ -96,8 +104,12 @@
 <img width="1080" height="587" alt="image" src="https://github.com/user-attachments/assets/cfa8dea3-ff05-4460-9906-220d863ef719" />
 
 ### 使用说明
+开发文档详细记录说明
 
-待整理~
+<img width="2560" height="1392" alt="image" src="https://github.com/user-attachments/assets/b2d7f06d-f5d3-440e-b5d6-26405a6a34a2" />
+<img width="2560" height="1392" alt="image" src="https://github.com/user-attachments/assets/e5caaadf-8843-4858-91f9-115a8c94038f" />
+
+
 
 ## 获取源码
 可添加本人联系方式：18348375641 （同微信）、即可获得改项目完整源码~  <br>
